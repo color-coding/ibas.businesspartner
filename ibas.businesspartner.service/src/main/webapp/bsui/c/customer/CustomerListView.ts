@@ -95,6 +95,20 @@ namespace businesspartner {
                                 }),
                             }),
                             new sap.extension.table.DataColumn("", {
+                                label: ibas.i18n.prop("bo_customer_dataowner"),
+                                template: new sap.extension.m.UserText("", {}).bindProperty("bindingValue", {
+                                    path: "dataOwner",
+                                    type: new sap.extension.data.Alphanumeric()
+                                })
+                            }),
+                            new sap.extension.table.DataColumn("", {
+                                label: ibas.i18n.prop("bo_customer_organization"),
+                                template: new sap.extension.m.OrganizationText("", {}).bindProperty("bindingValue", {
+                                    path: "organization",
+                                    type: new sap.extension.data.Alphanumeric()
+                                })
+                            }),
+                            new sap.extension.table.DataColumn("", {
                                 label: ibas.i18n.prop("bo_customer_remarks"),
                                 width: "20rem",
                                 template: new sap.extension.m.Text("", {
